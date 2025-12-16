@@ -1,5 +1,6 @@
 ## Hi I am Dabhoya Hitesh 👋
 ### 🚀 Full Stack Developer | Working at Laminds Surat
+![Profile Views](https://komarev.com/ghpvc/?username=DabhoyaHitesh&color=blue)
 
 - 🌱 I’m learning **full-stack devlopment**
 - 💬 Ask me about **React , Node , JavaScript**
@@ -20,7 +21,7 @@
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DabhoyaHitesh&show_icons=true&theme=radical)
 
-![Profile Views](https://komarev.com/ghpvc/?username=DabhoyaHitesh&color=blue)
+
 
 
 
